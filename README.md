@@ -66,3 +66,14 @@ Practice project from the Reproducible and Open Science lessons.
 ## Get the data
 
     pixi exec python scripts/download_data.py
+
+## Container
+
+Docker image built from `pixi.lock`:
+
+```bash
+docker build --platform linux/amd64 -f containers/Dockerfile --build-arg ENV_NAME=pipeline -t ltee-project:0.1.0 .
+```
+
+- Local image ID: `sha256:1cedc4e136833d8d6bbae62c42ed1b3128a1ca5bc861b12b84b875044f5a12eb`
+- Registry digest: `ltee-project@sha256:1cedc4e136833d8d6bbae62c42ed1b3128a1ca5bc861b12b84b875044f5a12eb`
