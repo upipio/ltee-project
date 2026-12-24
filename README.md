@@ -62,3 +62,7 @@ Project layout generated from the Reproducible and Open Science project template
 Raw reads are in the NCBI Sequence Read Archive under BioProject PRJNA295606 (runs SRR2589044, SRR2584863, SRR2584866). The trimmed subset used here is archived on figshare at https://doi.org/10.6084/m9.figshare.7726454 (CC0), and the reference genome (REL606) is from NCBI assembly GCA_000017985.1. All raw files can be downloaded and verified with `pixi exec python scripts/download_data.py`.
 
 Practice project from the Reproducible and Open Science lessons.
+
+## Get the data
+
+    pixi exec python scripts/download_data.py
