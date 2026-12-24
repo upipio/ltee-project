@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "LTEE variant calling"
+abstract: "Variant calling on LTEE E. coli samples"
+type: software
+authors:
+  - given-names: "Luthfi"
+    family-names: "Paundra Aunurrahman"
+    email: "luthfipaundra01@gmail.com"
+    orcid: "https://orcid.org/0009-0008-8695-0061"
+repository-code: "https://github.com/upipio/ltee-project"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-22"
