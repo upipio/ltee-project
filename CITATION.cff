@@ -1,14 +1,30 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "LTEE variant calling"
-abstract: "Variant calling on LTEE E. coli samples"
+abstract: "Variant calling on three E. coli clones from the Long-Term Evolution Experiment, with a sensitivity analysis of the variant filter."
 type: software
 authors:
   - given-names: "Luthfi"
-    family-names: "Paundra Aunurrahman"
+    family-names: "Paundra"
     email: "luthfipaundra01@gmail.com"
-    orcid: "https://orcid.org/0009-0008-8695-0061"
 repository-code: "https://github.com/upipio/ltee-project"
 license: MIT
 version: 0.1.0
-date-released: "2026-12-22"
+date-released: "2026-12-26"
+keywords:
+  - reproducibility
+  - variant calling
+  - Long-Term Evolution Experiment
+references:
+  - type: article
+    title: "Tempo and mode of genome evolution in a 50,000-generation experiment"
+    authors:
+      - family-names: "Tenaillon"
+        given-names: "Olivier"
+      - name: "et al."
+    journal: "Nature"
+    volume: 536
+    start: 165
+    end: 170
+    year: 2016
+    doi: "10.1038/nature18959"
